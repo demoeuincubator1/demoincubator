@@ -132,6 +132,52 @@ This makes it easy to extend with new features!
 - CSS3 (Grid, Flexbox, Gradients)
 - Vanilla JavaScript (ES6 Classes)
 
+## Prime Number Generator
+
+This project includes a prime number generator utility (`primes.js`) developed using Test-Driven Development (TDD).
+
+### Usage
+
+```javascript
+const { generatePrimes, isPrime } = require('./primes');
+
+// Generate first 10 prime numbers
+const primes = generatePrimes(10);
+console.log(primes); // [2, 3, 5, 7, 11, 13, 17, 19, 23, 29]
+
+// Check if a number is prime
+console.log(isPrime(17)); // true
+console.log(isPrime(18)); // false
+```
+
+### Running Tests
+
+```bash
+npm test                # Run all tests
+npm run test:watch      # Run tests in watch mode
+npm run test:coverage   # Run tests with coverage report
+```
+
+### API Reference
+
+#### `generatePrimes(count)`
+Generates the first N prime numbers.
+
+- **Parameters**: `count` (number): How many prime numbers to generate
+- **Returns**: Array of prime numbers
+- **Examples**:
+  - `generatePrimes(10)` → `[2, 3, 5, 7, 11, 13, 17, 19, 23, 29]`
+  - `generatePrimes(0)` → `[]`
+
+#### `isPrime(num)`
+Checks if a given number is prime.
+
+- **Parameters**: `num` (number): The number to check
+- **Returns**: Boolean (true if prime, false otherwise)
+- **Examples**:
+  - `isPrime(7)` → `true`
+  - `isPrime(8)` → `false`
+
 ## License
 
 Free to use for learning and demonstration purposes.
